@@ -23,10 +23,11 @@ Follow these steps to install and set up the project:
    php artisan migrate
    ```
 
-5. Install frontend stack (To avoid duplication, ensure that you run the command once with a specific stack):
+5. Install frontend components (To avoid duplication, ensure that you run the command once with a specific stack):
    ```
    php artisan install:frontend
    ```
+   After installing components, you can choose a **Package Manager** and one of the following stacks **AlpineJS + HTMX, LiveWire, InertiaJS + Svelte**: 
 
 6. Install authorization components (_optional_):
    ```
