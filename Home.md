@@ -2,18 +2,46 @@ Welcome to the laravel-starter-kit wiki!
 
 **Laravel Starter Kit** is a collection of tools and libraries to make developing your Laravel projects easier. This set includes several useful packages and tools that will help you quickly get started and easily develop web applications in Laravel.
 
-## Included Packages
+## Installation
 
-Laravel Starter Kit includes the following packages and tools:
+Follow these steps to install and set up the project:
 
-- [Laravel IDE Helper](https://github.com/barryvdh/laravel-ide-helper): Enhances your Laravel development experience with IDE support.
+1. Clone the repository from GitHub:
+   ```
+   git clone git@github.com:ideal-creative-lab/laravel-starter-kit.git
+   ```
 
-- [Laravel Lang](https://github.com/overtrue/laravel-lang): Simplifies language management in your Laravel applications, ideal for multilingual projects.
+2. Install [Laravel Framework](https://laravel.com/docs/10.x) and configure environment
+   
+3. Install necessary backend packages:
+   ``` 
+   php artisan install:backend
+   ``` 
+   After installing backend packages, you can choose one of the following content management systems (CMS): **Laravel Nova, Filament, Statamic**
+4. Run migration:
+   ```
+   php artisan migrate
+   ```
 
-- [Spatie's Ray](https://github.com/spatie/ray): A powerful real-time debugging tool that provides a new level of insight into your application.
+5. Install frontend stack (To avoid duplication, ensure that you run the command once with a specific stack):
+   ```
+   php artisan install:frontend
+   ```
 
-- [Laravel Telescope](https://laravel.com/docs/10.x/telescope): A full-featured debugging and introspection tool for your Laravel applications.
+6. Install authorization components (_optional_):
+   ```
+   php artisan install:auth
+   ```
+   
+   Options:
 
-- [Laravel Pint](https://laravel.com/docs/10.x/pint): A opinionated PHP code style fixer for your application.
+   `--halt` : Use this flag to publish HALT components. HALT components provide a simple and minimalistic authentication UI based on HTMX and Laravel.
 
-- [Pest](https://pestphp.com/): A modern and elegant testing framework for writing tests in PHP.
+   `--tall` : Use this flag to publish TALL components. TALL components provide a more dynamic and interactive authentication UI using Livewire.
+
+7. Start the development server:
+   ```
+   php artisan serve
+   ```
+
+You can now access the project by visiting the URL provided by the development server.
